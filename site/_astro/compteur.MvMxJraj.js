@@ -1,0 +1,1 @@
+import{t}from"./config.DikPPm61.js";function e(e,n,r){t.relayUrl&&fetch(`${t.relayUrl}/compteur`,{method:`POST`,body:JSON.stringify({event:e,country:n,lang:r}),keepalive:!0}).catch(()=>{})}export{e as t};
