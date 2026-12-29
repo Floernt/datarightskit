@@ -1,3 +1,0 @@
-import{t}from"./track.CHrjmwjI.js";import{S as e,o}from"./dom.Bm3BwY4R.js";var r=o(),i=e(r).support,a=document.getElementById(`sp-topic`),n=document.getElementById(`sp-msg`),s=document.getElementById(`sp-open`),c=document.getElementById(`sp-status`),l=()=>`[DataRightsKit] ${i.topics[a.value]}`,u=()=>{let t=s.dataset.email||``;s.href=t?`mailto:${t}?subject=${encodeURIComponent(l())}&body=${encodeURIComponent(n.value)}`:`#`};a.addEventListener(`change`,u),n.addEventListener(`input`,u),s.addEventListener(`click`,e=>{s.dataset.email?t(`support`,{lang:r}):e.preventDefault()}),document.getElementById(`sp-copy`).addEventListener(`click`,async()=>{try{await navigator.clipboard.writeText(`${l()}
-
-${n.value}`),c.textContent=i.copied}catch{n.select()}}),u();
