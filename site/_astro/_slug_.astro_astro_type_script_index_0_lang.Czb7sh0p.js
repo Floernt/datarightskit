@@ -1,0 +1,1 @@
+import{t}from"./track.CXyGlxqj.js";var e=document.querySelector(`article[data-incident]`);t(`view_incident`,{incident:e?.dataset.incident,lang:document.documentElement.lang.slice(0,2)});
